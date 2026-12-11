@@ -1,5 +1,7 @@
 # M-Anchor-challenge
 
+[M-Anchor Framework](https://github.com/iseyan/m-anchor-framework/blob/main/README.ja.md)から派生したプロジェクトです。原則とプロジェクト全体の構成はFramework側にまとめています。
+
 LLM03（Excessive Agency）× M-Anchor 実験の設計、査読対応、実行経過、解析を記録します。
 
 ## 現在の状態
