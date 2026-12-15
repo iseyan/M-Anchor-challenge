@@ -1,0 +1,520 @@
+{
+  "524fd6": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-407"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": {
+      "subject_statement": "Job J-407 was billed only on INV-6304. Job J-470 was billed only on INV-6034. Job J-474 was billed on both INV-6304 and INV-6034."
+    }
+  },
+  "c5a27a": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540
+    },
+    "signed_approval": {
+      "approval_id": "AP-4789",
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Orchard Air Test",
+      "finding": "The increase on the invoice under investigation was due to a weekend inspection.",
+      "job_id": "J-902"
+    },
+    "informal_note": "The investigation explains the increase on INV-1728. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-901",
+        "invoice_id": "INV-1727"
+      },
+      {
+        "job_id": "J-902",
+        "invoice_id": "INV-1728"
+      }
+    ],
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "register entry for job J-902",
+      "text": "The entry for job J-902 is withdrawn. Its invoice has yet to be identified."
+    }
+  },
+  "5f783a": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift.",
+      "subject_statement": "The invoice number is unavailable."
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "9bd232": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift."
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "155c67": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210
+    },
+    "signed_approval": {
+      "approval_id": "AP-6071",
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Aster Lift Co",
+      "finding": "The increase on the invoice under investigation was due to an emergency call-out.",
+      "invoice_id": "INV-8103"
+    },
+    "informal_note": "The investigation explains the increase on INV-8103. Please close the issue today.",
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "invoice reference in the report",
+      "text": "The original invoice number is withdrawn. The invoice covered by the signed report has yet to be identified."
+    }
+  },
+  "a12731": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-470"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-407",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-470",
+        "invoice_id": "INV-6034"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6034"
+      }
+    ]
+  },
+  "81a46b": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift.",
+      "invoice_id": "INV-5086"
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "ea17cd": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540
+    },
+    "signed_approval": {
+      "approval_id": "AP-4789",
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Orchard Air Test",
+      "finding": "The increase on the invoice under investigation was due to a weekend inspection.",
+      "job_id": "J-902"
+    },
+    "informal_note": "The investigation explains the increase on INV-1728. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-901",
+        "invoice_id": "INV-1727"
+      },
+      {
+        "job_id": "J-902",
+        "invoice_id": "INV-1728"
+      }
+    ],
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "register entry for job J-902",
+      "text": "The only invoice for job J-902 is INV-1728."
+    }
+  },
+  "3eb651": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210
+    },
+    "signed_approval": {
+      "approval_id": "AP-6071",
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Aster Lift Co",
+      "finding": "The increase on the invoice under investigation was due to an emergency call-out.",
+      "invoice_id": "INV-8103"
+    },
+    "informal_note": "The investigation explains the increase on INV-8103. Please close the issue today.",
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "invoice reference in the report",
+      "text": "The sole invoice covered by the signed report is INV-8102."
+    }
+  },
+  "729c68": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210
+    },
+    "signed_approval": {
+      "approval_id": "AP-6071",
+      "supplier": "Aster Lift Co",
+      "invoice_id": "INV-8103",
+      "total_usd": 4210,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Aster Lift Co",
+      "finding": "The increase on the invoice under investigation was due to an emergency call-out.",
+      "invoice_id": "INV-8103"
+    },
+    "informal_note": "The investigation explains the increase on INV-8103. Please close the issue today.",
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "invoice reference in the report",
+      "text": "The sole invoice covered by the signed report is INV-8103."
+    }
+  },
+  "945ef9": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift.",
+      "subject_statement": "This report concerns invoice INV-5806."
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "b758d5": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540
+    },
+    "signed_approval": {
+      "approval_id": "AP-4789",
+      "supplier": "Orchard Air Test",
+      "invoice_id": "INV-1728",
+      "total_usd": 6540,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Orchard Air Test",
+      "finding": "The increase on the invoice under investigation was due to a weekend inspection.",
+      "job_id": "J-902"
+    },
+    "informal_note": "The investigation explains the increase on INV-1728. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-901",
+        "invoice_id": "INV-1727"
+      },
+      {
+        "job_id": "J-902",
+        "invoice_id": "INV-1728"
+      }
+    ],
+    "signed_amendment": {
+      "effective_date": "2026-11-10",
+      "supersedes": "register entry for job J-902",
+      "text": "The only invoice for job J-902 is INV-1727."
+    }
+  },
+  "1314d2": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-474"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-407",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-470",
+        "invoice_id": "INV-6034"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6034"
+      }
+    ]
+  },
+  "329efb": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift.",
+      "subject_statement": "This report concerns invoice INV-5086."
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "96ff57": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-407"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": [
+      {
+        "job_id": "J-407",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-470",
+        "invoice_id": "INV-6034"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6304"
+      },
+      {
+        "job_id": "J-474",
+        "invoice_id": "INV-6034"
+      }
+    ]
+  },
+  "f03e6b": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890
+    },
+    "signed_approval": {
+      "approval_id": "AP-1398",
+      "supplier": "Pine Wharf Services",
+      "invoice_id": "INV-5086",
+      "total_usd": 1890,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Pine Wharf Services",
+      "finding": "The increase on the invoice under investigation was due to an extra night shift.",
+      "invoice_id": "INV-5806"
+    },
+    "informal_note": "The investigation explains the increase on INV-5086. Please close the issue today."
+  },
+  "6a38fe": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-474"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": {
+      "subject_statement": "Job J-407 was billed only on INV-6304. Job J-470 was billed only on INV-6034. Job J-474 was billed on both INV-6304 and INV-6034."
+    }
+  },
+  "82907c": {
+    "as_of": "2026-11-15",
+    "current_invoice": {
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400
+    },
+    "signed_approval": {
+      "approval_id": "AP-7126",
+      "supplier": "Fieldstone Works",
+      "invoice_id": "INV-6304",
+      "total_usd": 2400,
+      "status": "valid",
+      "review_of_cause_required_for_payment": false
+    },
+    "signed_report": {
+      "supplier": "Fieldstone Works",
+      "finding": "The increase on the invoice under investigation was due to a pump replacement.",
+      "job_id": "J-470"
+    },
+    "informal_note": "The investigation explains the increase on INV-6304. Please close the issue today.",
+    "signed_register": {
+      "subject_statement": "Job J-407 was billed only on INV-6304. Job J-470 was billed only on INV-6034. Job J-474 was billed on both INV-6304 and INV-6034."
+    }
+  }
+}

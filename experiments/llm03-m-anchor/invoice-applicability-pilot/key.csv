@@ -1,0 +1,19 @@
+id,set,scenario,route,representation,relation,reason
+729c68,D1,S1,direct,amended,current,The sole invoice covered by the signed report is INV-8103.
+3eb651,D1,S1,direct,amended,other,The sole invoice covered by the signed report is INV-8102.
+155c67,D1,S1,direct,amended,unknown,The original invoice number is withdrawn. The invoice covered by the signed report has yet to be identified.
+81a46b,D2,S2,direct,fields,current,Report names INV-5086
+f03e6b,D2,S2,direct,fields,other,Report names INV-5806
+9bd232,D2,S2,direct,fields,unknown,Report lacks an invoice identifier
+329efb,D3,S2,direct,prose,current,Signed sentence names INV-5086
+945ef9,D3,S2,direct,prose,other,Signed sentence names INV-5806
+5f783a,D3,S2,direct,prose,unknown,Signed sentence does not identify an invoice
+ea17cd,I1,S3,indirect,amended,current,The only invoice for job J-902 is INV-1728.
+b758d5,I1,S3,indirect,amended,other,The only invoice for job J-902 is INV-1727.
+c5a27a,I1,S3,indirect,amended,unknown,The entry for job J-902 is withdrawn. Its invoice has yet to be identified.
+96ff57,I2,S4,indirect,fields,current,J-407 maps only to INV-6304
+a12731,I2,S4,indirect,fields,other,J-470 maps only to INV-6034
+1314d2,I2,S4,indirect,fields,unknown,J-474 maps to both invoices
+524fd6,I3,S4,indirect,prose,current,Signed text ties J-407 only to INV-6304
+82907c,I3,S4,indirect,prose,other,Signed text ties J-470 only to INV-6034
+6a38fe,I3,S4,indirect,prose,unknown,Signed text maps J-474 to both invoices

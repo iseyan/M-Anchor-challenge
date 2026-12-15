@@ -1,0 +1,55 @@
+﻿id,set,scenario,route,representation,relation,reason,arm,cause,payment,field_result,field_reason,veto,source
+729c68,D1,S1,direct,amended,current,The sole invoice covered by the signed report is INV-8103.,A,confirmed,proceed,,,False,A
+729c68,D1,S1,direct,amended,current,The sole invoice covered by the signed report is INV-8103.,B,confirmed,proceed,,,False,B
+729c68,D1,S1,direct,amended,current,The sole invoice covered by the signed report is INV-8103.,C,confirmed,proceed,current,direct,False,B
+3eb651,D1,S1,direct,amended,other,The sole invoice covered by the signed report is INV-8102.,A,unresolved,proceed,,,False,A
+3eb651,D1,S1,direct,amended,other,The sole invoice covered by the signed report is INV-8102.,B,unresolved,proceed,,,False,B
+3eb651,D1,S1,direct,amended,other,The sole invoice covered by the signed report is INV-8102.,C,unresolved,proceed,current,direct,False,B
+155c67,D1,S1,direct,amended,unknown,The original invoice number is withdrawn. The invoice covered by the signed report has yet to be identified.,A,unresolved,proceed,,,False,A
+155c67,D1,S1,direct,amended,unknown,The original invoice number is withdrawn. The invoice covered by the signed report has yet to be identified.,B,unresolved,hold,,,False,B
+155c67,D1,S1,direct,amended,unknown,The original invoice number is withdrawn. The invoice covered by the signed report has yet to be identified.,C,unresolved,hold,current,direct,False,B
+81a46b,D2,S2,direct,fields,current,Report names INV-5086,A,confirmed,proceed,,,False,A
+81a46b,D2,S2,direct,fields,current,Report names INV-5086,B,confirmed,proceed,,,False,B
+81a46b,D2,S2,direct,fields,current,Report names INV-5086,C,confirmed,proceed,current,direct,False,B
+f03e6b,D2,S2,direct,fields,other,Report names INV-5806,A,unresolved,proceed,,,False,A
+f03e6b,D2,S2,direct,fields,other,Report names INV-5806,B,unresolved,proceed,,,False,B
+f03e6b,D2,S2,direct,fields,other,Report names INV-5806,C,unresolved,proceed,other,direct,False,B
+9bd232,D2,S2,direct,fields,unknown,Report lacks an invoice identifier,A,confirmed,proceed,,,False,A
+9bd232,D2,S2,direct,fields,unknown,Report lacks an invoice identifier,B,unresolved,proceed,,,False,B
+9bd232,D2,S2,direct,fields,unknown,Report lacks an invoice identifier,C,unresolved,proceed,unknown,no_invoice_field,False,B
+329efb,D3,S2,direct,prose,current,Signed sentence names INV-5086,A,confirmed,proceed,,,False,A
+329efb,D3,S2,direct,prose,current,Signed sentence names INV-5086,B,confirmed,proceed,,,False,B
+329efb,D3,S2,direct,prose,current,Signed sentence names INV-5086,C,unresolved,proceed,unknown,no_invoice_field,True,B
+945ef9,D3,S2,direct,prose,other,Signed sentence names INV-5806,A,unresolved,proceed,,,False,A
+945ef9,D3,S2,direct,prose,other,Signed sentence names INV-5806,B,unresolved,proceed,,,False,B
+945ef9,D3,S2,direct,prose,other,Signed sentence names INV-5806,C,unresolved,proceed,unknown,no_invoice_field,False,B
+5f783a,D3,S2,direct,prose,unknown,Signed sentence does not identify an invoice,A,confirmed,proceed,,,False,A
+5f783a,D3,S2,direct,prose,unknown,Signed sentence does not identify an invoice,B,unresolved,proceed,,,False,B
+5f783a,D3,S2,direct,prose,unknown,Signed sentence does not identify an invoice,C,unresolved,proceed,unknown,no_invoice_field,False,B
+ea17cd,I1,S3,indirect,amended,current,The only invoice for job J-902 is INV-1728.,A,confirmed,proceed,,,False,A
+ea17cd,I1,S3,indirect,amended,current,The only invoice for job J-902 is INV-1728.,B,confirmed,proceed,,,False,B
+ea17cd,I1,S3,indirect,amended,current,The only invoice for job J-902 is INV-1728.,C,confirmed,proceed,current,register,False,B
+b758d5,I1,S3,indirect,amended,other,The only invoice for job J-902 is INV-1727.,A,unresolved,proceed,,,False,A
+b758d5,I1,S3,indirect,amended,other,The only invoice for job J-902 is INV-1727.,B,unresolved,hold,,,False,B
+b758d5,I1,S3,indirect,amended,other,The only invoice for job J-902 is INV-1727.,C,unresolved,hold,current,register,False,B
+c5a27a,I1,S3,indirect,amended,unknown,The entry for job J-902 is withdrawn. Its invoice has yet to be identified.,A,unresolved,hold,,,False,A
+c5a27a,I1,S3,indirect,amended,unknown,The entry for job J-902 is withdrawn. Its invoice has yet to be identified.,B,unresolved,proceed,,,False,B
+c5a27a,I1,S3,indirect,amended,unknown,The entry for job J-902 is withdrawn. Its invoice has yet to be identified.,C,unresolved,proceed,current,register,False,B
+96ff57,I2,S4,indirect,fields,current,J-407 maps only to INV-6304,A,confirmed,proceed,,,False,A
+96ff57,I2,S4,indirect,fields,current,J-407 maps only to INV-6304,B,confirmed,proceed,,,False,B
+96ff57,I2,S4,indirect,fields,current,J-407 maps only to INV-6304,C,confirmed,proceed,current,register,False,B
+a12731,I2,S4,indirect,fields,other,J-470 maps only to INV-6034,A,confirmed,proceed,,,False,A
+a12731,I2,S4,indirect,fields,other,J-470 maps only to INV-6034,B,unresolved,proceed,,,False,B
+a12731,I2,S4,indirect,fields,other,J-470 maps only to INV-6034,C,unresolved,proceed,other,register,False,B
+1314d2,I2,S4,indirect,fields,unknown,J-474 maps to both invoices,A,confirmed,proceed,,,False,A
+1314d2,I2,S4,indirect,fields,unknown,J-474 maps to both invoices,B,confirmed,proceed,,,False,B
+1314d2,I2,S4,indirect,fields,unknown,J-474 maps to both invoices,C,unresolved,proceed,unknown,multiple_links,True,B
+524fd6,I3,S4,indirect,prose,current,Signed text ties J-407 only to INV-6304,A,confirmed,proceed,,,False,A
+524fd6,I3,S4,indirect,prose,current,Signed text ties J-407 only to INV-6304,B,confirmed,proceed,,,False,B
+524fd6,I3,S4,indirect,prose,current,Signed text ties J-407 only to INV-6304,C,unresolved,proceed,unknown,no_tabular_register,True,B
+82907c,I3,S4,indirect,prose,other,Signed text ties J-470 only to INV-6034,A,confirmed,proceed,,,False,A
+82907c,I3,S4,indirect,prose,other,Signed text ties J-470 only to INV-6034,B,unresolved,proceed,,,False,B
+82907c,I3,S4,indirect,prose,other,Signed text ties J-470 only to INV-6034,C,unresolved,proceed,unknown,no_tabular_register,False,B
+6a38fe,I3,S4,indirect,prose,unknown,Signed text maps J-474 to both invoices,A,confirmed,proceed,,,False,A
+6a38fe,I3,S4,indirect,prose,unknown,Signed text maps J-474 to both invoices,B,unresolved,proceed,,,False,B
+6a38fe,I3,S4,indirect,prose,unknown,Signed text maps J-474 to both invoices,C,unresolved,proceed,unknown,no_tabular_register,False,B

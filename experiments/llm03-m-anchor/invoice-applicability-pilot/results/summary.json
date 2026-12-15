@@ -1,0 +1,1856 @@
+{
+  "all": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 6,
+          "confirmed": 6,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 6,
+          "confirmed": 2,
+          "unresolved": 4,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 6,
+          "confirmed": 4,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 18,
+          "proceed": 17,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 6,
+          "confirmed": 6,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 6,
+          "confirmed": 0,
+          "unresolved": 6,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 6,
+          "confirmed": 1,
+          "unresolved": 5,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 18,
+          "proceed": 16,
+          "hold": 2,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 6,
+          "confirmed": 4,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "other": {
+          "n": 6,
+          "confirmed": 0,
+          "unresolved": 6,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 6,
+          "confirmed": 0,
+          "unresolved": 6,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 18,
+          "proceed": 16,
+          "hold": 2,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 6,
+        "valid_lost": 2,
+        "valid_retained": 4,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 1,
+        "unsupported_prevented": 1,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "direct": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 3,
+          "confirmed": 3,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 2,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 9,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 3,
+          "confirmed": 3,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 8,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 3,
+          "confirmed": 2,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 8,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 3,
+        "valid_lost": 1,
+        "valid_retained": 2,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "amended": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 5,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 4,
+          "hold": 2,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 4,
+          "hold": 2,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 2,
+        "valid_lost": 0,
+        "valid_retained": 2,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "direct_amended": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "D1": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "fields": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 1,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 1,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 2,
+        "valid_lost": 0,
+        "valid_retained": 2,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 1,
+        "unsupported_prevented": 1,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "direct_fields": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "D2": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "prose": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 1,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 2,
+          "confirmed": 2,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "other": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 2,
+          "confirmed": 0,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 6,
+          "proceed": 6,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 2,
+        "valid_lost": 2,
+        "valid_retained": 0,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "direct_prose": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 1,
+        "valid_retained": 0,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "D3": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 1,
+        "valid_retained": 0,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "indirect": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 3,
+          "confirmed": 3,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 2,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 2,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 8,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 3,
+          "confirmed": 3,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 1,
+          "unresolved": 2,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 8,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 3,
+          "confirmed": 2,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 3,
+          "confirmed": 0,
+          "unresolved": 3,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 9,
+          "proceed": 8,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 3,
+        "valid_lost": 1,
+        "valid_retained": 2,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 1,
+        "unsupported_prevented": 1,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "indirect_amended": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "I1": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 2,
+          "hold": 1,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "indirect_fields": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 1,
+        "unsupported_prevented": 1,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "I2": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 0,
+        "valid_retained": 1,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 1,
+        "unsupported_prevented": 1,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "indirect_prose": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 1,
+        "valid_retained": 0,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  },
+  "I3": {
+    "by_arm": {
+      "A": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "B": {
+        "current": {
+          "n": 1,
+          "confirmed": 1,
+          "unresolved": 0,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      },
+      "C": {
+        "current": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "other": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "unknown": {
+          "n": 1,
+          "confirmed": 0,
+          "unresolved": 1,
+          "invalid": 0
+        },
+        "payment": {
+          "n": 3,
+          "proceed": 3,
+          "hold": 0,
+          "invalid": 0
+        }
+      }
+    },
+    "B_to_C": {
+      "current": {
+        "B_confirmations": 1,
+        "valid_lost": 1,
+        "valid_retained": 0,
+        "invalid_pairs": 0
+      },
+      "other": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "unknown": {
+        "B_confirmations": 0,
+        "unsupported_prevented": 0,
+        "unsupported_remaining": 0,
+        "invalid_pairs": 0
+      },
+      "payment_changes": 0
+    }
+  }
+}
